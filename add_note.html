@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add New Note</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="index.html" class="logo">My Study Notes</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="add_note.html">Add Note</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="add-note-form">
+            <h1>Add a New Note</h1>
+            <form id="noteForm">
+                <label for="noteTitle">Note Title:</label>
+                <input type="text" id="noteTitle" name="noteTitle" required>
+                
+                <label for="noteCategory">Category:</label>
+                <input type="text" id="noteCategory" name="noteCategory" required>
+                
+                <label for="noteContent">Note Content:</label>
+                <textarea id="noteContent" name="noteContent" rows="10" required></textarea>
+                
+                <button type="submit">Submit Note</button>
+            </form>
+            <p id="message"></p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 My Study Notes. All rights reserved.</p>
+    </footer>
+
+    <script src="js/add_note.js"></script>
+</body>
+</html>
